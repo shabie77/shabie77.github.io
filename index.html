@@ -11,11 +11,14 @@
     <meta property="og:url" content="https://shabie77.github.io/">
     <meta property="og:title" content="Mohammed Shabil E | Data Analyst Portfolio">
     <meta property="og:description" content="Excel Power Pivot dashboards, MySQL pricing analytics, Python EDA across 50,000 orders, and a live Kerala nursing admission analytics app.">
-    <meta property="og:image" content="https://shabie77.github.io/assets/lbs-predictor-placeholder.jpg">
+    <meta property="og:image" content="https://shabie77.github.io/assets/og-preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Mohammed Shabil E Data Analyst portfolio preview featuring Excel, MySQL, Python EDA, and LBS Tool metrics">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Mohammed Shabil E | Data Analyst Portfolio">
     <meta name="twitter:description" content="Data Analyst portfolio covering Excel, MySQL, Python EDA, and live admission analytics.">
-    <meta name="twitter:image" content="https://shabie77.github.io/assets/lbs-predictor-placeholder.jpg">
+    <meta name="twitter:image" content="https://shabie77.github.io/assets/og-preview.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <style>
@@ -278,32 +281,6 @@
             transform: scale(1.02);
         }
 
-        .project-metrics {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 12px;
-            padding: 20px 24px;
-            background: linear-gradient(135deg, #111b18 0%, #141414 100%);
-            border-bottom: 1px solid var(--border);
-        }
-
-        .metric-box {
-            display: flex;
-            flex-direction: column;
-            gap: 2px;
-        }
-
-        .metric-value {
-            font-size: clamp(1.1rem, 2.5vw, 1.35rem);
-            font-weight: 700;
-            color: var(--accent);
-        }
-
-        .metric-label {
-            font-size: 0.78rem;
-            color: var(--text-muted);
-        }
-
         .project-content {
             padding: 24px;
         }
@@ -549,12 +526,6 @@
                 padding: 40px 0;
             }
 
-            .project-metrics {
-                grid-template-columns: 1fr;
-                gap: 10px;
-                padding: 16px 20px;
-            }
-
             .project-links {
                 flex-direction: column;
                 gap: 10px;
@@ -618,19 +589,8 @@
 
                     <!-- Project 1: Excel Dashboard -->
                     <article class="project-card">
-                        <div class="project-metrics" aria-label="Excel dashboard key metrics">
-                            <div class="metric-box">
-                                <span class="metric-value">199</span>
-                                <span class="metric-label">Active Employees (6 Depts)</span>
-                            </div>
-                            <div class="metric-box">
-                                <span class="metric-value">$15.04M</span>
-                                <span class="metric-label">Total Payroll Tracked</span>
-                            </div>
-                            <div class="metric-box">
-                                <span class="metric-value">13.25%</span>
-                                <span class="metric-label">Top Performer Ratio</span>
-                            </div>
+                        <div class="project-image">
+                            <img src="assets/excel-dashboard-card.png" width="1200" height="675" loading="lazy" alt="Enterprise Workforce and Compensation Excel dashboard showing 199 active employees, $15.04M total payroll, $75,562 average salary, 13.25% top performer ratio, charts, and Department slicer">
                         </div>
                         <div class="project-content">
                             <h3 class="project-title">Enterprise Workforce &amp; Compensation Dashboard</h3>
@@ -650,19 +610,8 @@
 
                     <!-- Project 2: MySQL Analytics -->
                     <article class="project-card">
-                        <div class="project-metrics" aria-label="MySQL project key metrics">
-                            <div class="metric-box">
-                                <span class="metric-value">5,436</span>
-                                <span class="metric-label">Listing Records</span>
-                            </div>
-                            <div class="metric-box">
-                                <span class="metric-value">51.99%</span>
-                                <span class="metric-label">Top 2 Merchant Share</span>
-                            </div>
-                            <div class="metric-box">
-                                <span class="metric-value">12</span>
-                                <span class="metric-label">Structured MySQL Queries</span>
-                            </div>
+                        <div class="project-image">
+                            <img src="assets/sql-pricing-card.png" width="1200" height="675" loading="lazy" alt="MySQL e-commerce listing analytics chart showing top merchants Bestbuy.com at 31.87%, bhphotovideo.com at 20.12%, Beach Camera at 10.70%, and Walmart.com at 8.95% across 5,436 listings">
                         </div>
                         <div class="project-content">
                             <h3 class="project-title">E-Commerce Listing &amp; Pricing Analytics</h3>
@@ -682,19 +631,8 @@
 
                     <!-- Project 3: Python EDA -->
                     <article class="project-card">
-                        <div class="project-metrics" aria-label="Python EDA key metrics">
-                            <div class="metric-box">
-                                <span class="metric-value">50,000</span>
-                                <span class="metric-label">Orders Analyzed (62 Fields)</span>
-                            </div>
-                            <div class="metric-box">
-                                <span class="metric-value">$20.06M</span>
-                                <span class="metric-label">Gross Merchandise Value</span>
-                            </div>
-                            <div class="metric-box">
-                                <span class="metric-value">~70%</span>
-                                <span class="metric-label">Flat Discount Incidence</span>
-                            </div>
+                        <div class="project-image">
+                            <img src="assets/python-eda-card.png" width="1200" height="675" loading="lazy" alt="Python EDA chart of 50,000 e-commerce orders ($20.06M GMV) showing flat discount incidence near 70% and median order values from $286.44 to $288.31 across Regular, Premium, and VIP tiers">
                         </div>
                         <div class="project-content">
                             <h3 class="project-title">E-Commerce Sales, Margin &amp; Discount Analysis (2025)</h3>
@@ -715,7 +653,7 @@
                     <!-- Project 4: LBS Tool -->
                     <article class="project-card">
                         <div class="project-image">
-                            <img src="assets/lbs-predictor-placeholder.jpg" loading="lazy" alt="LBS Tool Kerala B.Sc. Nursing admission cutoff analytics interface preview showing PCB marks input, district selection, and college cutoff classifications">
+                            <img src="assets/lbs-predictor-placeholder.jpg" width="1600" height="900" loading="lazy" alt="LBS Tool Kerala B.Sc. Nursing admission cutoff analytics interface preview showing PCB marks input, district selection, and college cutoff classifications">
                         </div>
                         <div class="project-content">
                             <h3 class="project-title">LBS Tool: B.Sc. Nursing Admission Analytics Platform</h3>
@@ -741,7 +679,7 @@
                 <div class="projects-grid">
                     <article class="project-card">
                         <div class="project-image">
-                            <img src="assets/crypton-intel-placeholder.jpg" loading="lazy" alt="Crypton Intel Telegram market intelligence dashboard preview showing candlestick structure, RSI levels, and scheduled digest formatting">
+                            <img src="assets/crypton-intel-placeholder.jpg" width="1536" height="1024" loading="lazy" alt="Crypton Intel Telegram market intelligence dashboard preview showing candlestick structure, RSI levels, and scheduled digest formatting">
                         </div>
                         <div class="project-content">
                             <h3 class="project-title">Crypton Intel: Market Intelligence &amp; Telegram Bot</h3>
