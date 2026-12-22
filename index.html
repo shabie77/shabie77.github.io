@@ -3,7 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mohammed Shabil E — Data Analyst & Product Builder</title>
+    <title>Mohammed Shabil E | Data Analyst (SQL, Excel, Python)</title>
+    <meta name="description" content="Portfolio of Mohammed Shabil E, a Data Analyst in Kochi working with Excel Power Pivot Data Models, MySQL, and Python EDA across e-commerce, HR, and education datasets.">
+    <link rel="canonical" href="https://shabie77.github.io/">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230a0a0a'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Inter,Arial,sans-serif' font-size='24' font-weight='700' fill='%2300C896'%3EMSE%3C/text%3E%3C/svg%3E">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://shabie77.github.io/">
+    <meta property="og:title" content="Mohammed Shabil E | Data Analyst Portfolio">
+    <meta property="og:description" content="Excel Power Pivot dashboards, MySQL pricing analytics, Python EDA across 50,000 orders, and a live Kerala nursing admission analytics app.">
+    <meta property="og:image" content="https://shabie77.github.io/assets/lbs-predictor-placeholder.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Mohammed Shabil E | Data Analyst Portfolio">
+    <meta name="twitter:description" content="Data Analyst portfolio covering Excel, MySQL, Python EDA, and live admission analytics.">
+    <meta name="twitter:image" content="https://shabie77.github.io/assets/lbs-predictor-placeholder.jpg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <style>
@@ -14,7 +26,7 @@
             --surface: #111111;
             --surface-light: #1a1a1a;
             --text: #e8e8e8;
-            --text-muted: #888888;
+            --text-muted: #9a9a9a;
             --border: #222222;
         }
 
@@ -104,8 +116,8 @@
         }
 
         .avatar {
-            width: 120px;
-            height: 120px;
+            width: 112px;
+            height: 112px;
             border-radius: 50%;
             background: var(--surface);
             border: 3px solid var(--accent);
@@ -113,7 +125,7 @@
             align-items: center;
             justify-content: center;
             margin: 0 auto 24px;
-            font-size: 2.5rem;
+            font-size: 2.2rem;
             font-weight: 700;
             color: var(--accent);
             letter-spacing: 2px;
@@ -128,11 +140,11 @@
         }
 
         .hero-tagline {
-            font-size: clamp(1rem, 2.5vw, 1.25rem);
+            font-size: clamp(1rem, 2.4vw, 1.15rem);
             color: var(--text-muted);
             font-weight: 400;
             margin-bottom: 28px;
-            max-width: 600px;
+            max-width: 640px;
             margin-left: auto;
             margin-right: auto;
         }
@@ -201,15 +213,24 @@
             margin-left: 8px;
         }
 
+        .subsection-title {
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            margin: 36px 0 16px;
+        }
+
         /* About */
         .about-text {
-            font-size: 1.05rem;
+            font-size: 1.02rem;
             color: var(--text-muted);
-            max-width: 700px;
+            max-width: 720px;
         }
 
         .about-text p {
-            margin-bottom: 16px;
+            margin-bottom: 14px;
         }
 
         .about-text strong {
@@ -228,12 +249,12 @@
             border: 1px solid var(--border);
             border-radius: 12px;
             overflow: hidden;
-            transition: all 0.3s ease;
+            transition: all 0.25s ease;
         }
 
         .project-card:hover {
             border-color: var(--accent);
-            transform: translateY(-4px);
+            transform: translateY(-3px);
             box-shadow: 0 8px 32px rgba(0, 200, 150, 0.08);
         }
 
@@ -243,7 +264,6 @@
             background: var(--surface-light);
             overflow: hidden;
             border-bottom: 1px solid var(--border);
-            position: relative;
         }
 
         .project-image img {
@@ -256,6 +276,32 @@
 
         .project-card:hover .project-image img {
             transform: scale(1.02);
+        }
+
+        .project-metrics {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+            padding: 20px 24px;
+            background: linear-gradient(135deg, #111b18 0%, #141414 100%);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .metric-box {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+
+        .metric-value {
+            font-size: clamp(1.1rem, 2.5vw, 1.35rem);
+            font-weight: 700;
+            color: var(--accent);
+        }
+
+        .metric-label {
+            font-size: 0.78rem;
+            color: var(--text-muted);
         }
 
         .project-content {
@@ -295,7 +341,7 @@
 
         .project-links {
             display: flex;
-            gap: 16px;
+            gap: 20px;
             flex-wrap: wrap;
         }
 
@@ -315,7 +361,7 @@
         }
 
         .project-link::after {
-            content: '→';
+            content: '\2192';
             font-size: 0.85rem;
             transition: transform 0.2s;
         }
@@ -327,11 +373,7 @@
         /* Skills */
         .skills-grid {
             display: grid;
-            gap: 24px;
-        }
-
-        .skill-group {
-            margin-bottom: 8px;
+            gap: 22px;
         }
 
         .skill-group-title {
@@ -352,7 +394,7 @@
         .skill-tag {
             background: var(--surface);
             border: 1px solid var(--border);
-            padding: 8px 16px;
+            padding: 8px 14px;
             border-radius: 6px;
             font-size: 0.875rem;
             color: var(--text);
@@ -366,7 +408,11 @@
 
         /* Experience */
         .exp-item {
-            margin-bottom: 32px;
+            margin-bottom: 30px;
+        }
+
+        .exp-item:last-child {
+            margin-bottom: 0;
         }
 
         .exp-header {
@@ -375,7 +421,7 @@
             align-items: baseline;
             flex-wrap: wrap;
             gap: 8px;
-            margin-bottom: 6px;
+            margin-bottom: 4px;
         }
 
         .exp-title {
@@ -403,14 +449,14 @@
         .exp-bullets li {
             font-size: 0.95rem;
             color: var(--text-muted);
-            line-height: 1.7;
-            padding-left: 20px;
+            line-height: 1.65;
+            padding-left: 18px;
             position: relative;
             margin-bottom: 6px;
         }
 
         .exp-bullets li::before {
-            content: '—';
+            content: '\2022';
             position: absolute;
             left: 0;
             color: var(--accent);
@@ -445,10 +491,10 @@
         }
 
         .contact-value {
-            font-size: 0.95rem;
+            font-size: 0.92rem;
             color: var(--text);
             text-decoration: none;
-            word-break: break-all;
+            word-break: break-word;
         }
 
         .contact-value:hover {
@@ -457,7 +503,7 @@
 
         /* Footer */
         .footer {
-            padding: 40px 0;
+            padding: 36px 0;
             text-align: center;
         }
 
@@ -469,7 +515,7 @@
 
         .footer-cta {
             color: var(--accent);
-            font-size: 0.9rem;
+            font-size: 0.88rem;
         }
 
         /* Responsive */
@@ -503,290 +549,366 @@
                 padding: 40px 0;
             }
 
+            .project-metrics {
+                grid-template-columns: 1fr;
+                gap: 10px;
+                padding: 16px 20px;
+            }
+
             .project-links {
                 flex-direction: column;
-                gap: 8px;
+                gap: 10px;
             }
 
             .exp-header {
                 flex-direction: column;
-                gap: 4px;
+                gap: 2px;
             }
         }
     </style>
-<base target="_blank">
 </head>
-<body>
+<body id="top">
 
     <!-- Navigation -->
-    <nav class="nav">
+    <nav class="nav" aria-label="Primary navigation">
         <div class="nav-inner">
-            <a href="#" class="nav-logo" onclick="return false;">MSE</a>
-            <button class="nav-toggle" onclick="document.querySelector('.nav-links').classList.toggle('active')">☰</button>
-            <ul class="nav-links">
-                <li><a href="#about" class="nav-anchor">About</a></li>
-                <li><a href="#projects" class="nav-anchor">Projects</a></li>
-                <li><a href="#skills" class="nav-anchor">Skills</a></li>
-                <li><a href="#experience" class="nav-anchor">Experience</a></li>
-                <li><a href="#contact" class="nav-anchor">Contact</a></li>
+            <a href="#top" class="nav-logo">MSE</a>
+            <button type="button" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" onclick="toggleNav(this)">&#9776;</button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
         </div>
     </nav>
 
     <!-- Hero -->
-    <section class="hero">
+    <header class="hero">
         <div class="container">
-            <div class="avatar">MSE</div>
+            <div class="avatar" aria-hidden="true">MSE</div>
             <h1 class="hero-name">Mohammed Shabil E</h1>
-            <p class="hero-tagline">Data Analytics Student | Self-Taught Builder of 3 Production Projects | Python & AI Integration | Open to Remote</p>
+            <p class="hero-tagline">Data Analyst | SQL, Excel, Python and Pandas | B.Com Finance | E-Commerce and Operations Analytics</p>
             <div class="hero-cta">
-                <a href="#projects" class="btn btn-primary hero-anchor">View Projects</a>
-                <a href="mailto:mhdshabil17@gmail.com" class="btn btn-secondary">Get in Touch</a>
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a href="mailto:mohdshabil.e@gmail.com?subject=Resume%20Request" class="btn btn-secondary">Request Resume</a>
             </div>
         </div>
-    </section>
+    </header>
 
-    <!-- About -->
-    <section class="section" id="about">
-        <div class="container">
-            <h2 class="section-title">About</h2>
-            <div class="about-text">
-                <p>I'm a <strong>self-taught builder</strong> with a foundation in finance, logistics, and data analytics. While pursuing my Data Analytics program at <strong>SMEC Technologies</strong>, I've built 3 production-grade tech projects that solve real problems.</p>
-                <p>My 3-month internship at <strong>Malabar Logistics (IATA Accredited)</strong> gave me hands-on experience with international cargo documentation, ICEGate customs filings, and ERP operations. I'm also an <strong>active crypto and forex trader</strong>, applying technical analysis and data-driven decision-making in live markets.</p>
-                <p>Currently <strong>open to remote roles</strong> in data analysis, business operations, and technical product support.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects -->
-    <section class="section" id="projects">
-        <div class="container">
-            <h2 class="section-title">Selected Projects</h2>
-            <div class="projects-grid">
-
-                <!-- Project 1: Devicelytics -->
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="assets/devicelytics-placeholder.png" alt="Devicelytics — AI-Powered Device Evaluation Interface showing Prova AI chat with fair deal verdict, battery health 92%, risk score 18/100, and estimated resale value ₹82K–₹87K">
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">Devicelytics — AI-Powered Device Evaluation PWA</h3>
-                        <p class="project-desc">End-to-end progressive web app for used smartphone evaluation in the Indian market. Features AI-driven price analysis, IMEI verification via government portal, battery health diagnostics, and risk scoring. Built with a progressive step-based UX optimized for mobile users across Kerala and India.</p>
-                        <div class="project-tech">
-                            <span class="tech-pill">Python</span>
-                            <span class="tech-pill">JavaScript</span>
-                            <span class="tech-pill">Gemini Flash 2.0</span>
-                            <span class="tech-pill">Vercel</span>
-                            <span class="tech-pill">Razorpay</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://devicelytics.vercel.app/" target="_blank" rel="noopener" class="project-link">Live App</a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 2: Crypton Intel -->
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="assets/crypton-intel-placeholder.png" alt="Crypton Intel — Crypto Market Intelligence Dashboard showing BTC/ETH/SOL pricing, 4H candlestick chart with support/resistance levels, RSI indicators, volume analysis, liquidation data, and Telegram digest preview">
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">Crypton Intel — Telegram Crypto Market Intelligence Bot</h3>
-                        <p class="project-desc">Modular crypto market intelligence system delivering structured daily digests and real-time alerts. Built on deterministic logic — Python handles all technical analysis (RSI, market structure, volume, MACD), AI provides narrative context only. Features confluence engine, lifecycle tracking, watch zones, and persistent state management.</p>
-                        <div class="project-tech">
-                            <span class="tech-pill">Python</span>
-                            <span class="tech-pill">SQLite</span>
-                            <span class="tech-pill">AWS EC2</span>
-                            <span class="tech-pill">Groq API</span>
-                            <span class="tech-pill">Telegram API</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://t.me/Alert71_bot" target="_blank" rel="noopener" class="project-link">Telegram Bot</a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 3: LBS Predictor -->
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="assets/lbs-predictor-placeholder.png" alt="LBS Predictor — Kerala Nursing Admission Intelligence Platform showing PCB marks input, district selection, college recommendations with 2025 cutoff trends, match scores, and mobile responsive preview">
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">LBS Predictor — Kerala Nursing Admission Intelligence</h3>
-                        <p class="project-desc">Smart admission probability analyzer for Kerala LBS nursing aspirants. Automated data pipeline scrapes official cutoff data, calculates match probability based on PCB marks and district preference, and delivers structured college recommendations with year-over-year trend analysis. Covers 162+ colleges across Kozhikode, Malappuram, Ernakulam, Kannur, and Thrissur.</p>
-                        <div class="project-tech">
-                            <span class="tech-pill">Python</span>
-                            <span class="tech-pill">Selenium</span>
-                            <span class="tech-pill">Google Sheets</span>
-                            <span class="tech-pill">Vercel</span>
-                            <span class="tech-pill">Razorpay</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://lbs-tool.vercel.app/" target="_blank" rel="noopener" class="project-link">Live App</a>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills -->
-    <section class="section" id="skills">
-        <div class="container">
-            <h2 class="section-title">Technical Skills</h2>
-            <div class="skills-grid">
-
-                <div class="skill-group">
-                    <div class="skill-group-title">Data & Tools</div>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Python</span>
-                        <span class="skill-tag">SQL</span>
-                        <span class="skill-tag">Excel</span>
-                        <span class="skill-tag">Git</span>
-                        <span class="skill-tag">Pandas</span>
-                        <span class="skill-tag">Data Analysis</span>
-                        <span class="skill-tag">Data Visualization</span>
-                    </div>
-                </div>
-
-                <div class="skill-group">
-                    <div class="skill-group-title">Platforms</div>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Vercel</span>
-                        <span class="skill-tag">Railway</span>
-                        <span class="skill-tag">AWS EC2</span>
-                    </div>
-                </div>
-
-                <div class="skill-group">
-                    <div class="skill-group-title">AI & APIs</div>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Gemini Flash 2.0</span>
-                        <span class="skill-tag">Groq</span>
-                        <span class="skill-tag">NVIDIA NIM</span>
-                        <span class="skill-tag">Razorpay</span>
-                        <span class="skill-tag">Telegram API</span>
-                        <span class="skill-tag">API Integration</span>
-                        <span class="skill-tag">Prompt Engineering</span>
-                    </div>
-                </div>
-
-                <div class="skill-group">
-                    <div class="skill-group-title">Domain</div>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Financial Analysis</span>
-                        <span class="skill-tag">Logistics Operations</span>
-                        <span class="skill-tag">E-commerce Operations</span>
-                        <span class="skill-tag">Workflow Automation</span>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- Experience -->
-    <section class="section" id="experience">
-        <div class="container">
-            <h2 class="section-title">Experience</h2>
-
-            <div class="exp-item">
-                <div class="exp-header">
-                    <span class="exp-title">Cargo Operation Executive</span>
-                    <span class="exp-date">Dec 2025 – Feb 2026</span>
-                </div>
-                <div class="exp-company">Malabar Logistics (IATA Accredited) — Kondotti, Kerala</div>
-                <ul class="exp-bullets">
-                    <li>Prepared Air Waybills (AWB) and export documentation for international cargo shipments</li>
-                    <li>Filed customs declarations on India's ICEGate portal including eSanchit paperless submissions</li>
-                    <li>Operated Focus ERP software to record HSN codes and commodity data</li>
-                    <li>Coordinated physical cargo inspection at Plant Quarantine (PQ) Office, Calicut Airport</li>
-                    <li>Ensured full compliance with IATA regulations throughout the export workflow</li>
-                </ul>
-            </div>
-
-            <div class="exp-item">
-                <div class="exp-header">
-                    <span class="exp-title">Data Analytics Intern</span>
-                    <span class="exp-date">Apr 2026 – Present</span>
-                </div>
-                <div class="exp-company">SMEC Labs — Kochi, Kerala</div>
-                <ul class="exp-bullets">
-                    <li>Learning Python, SQL, data visualization, and statistical analysis through structured coursework</li>
-                    <li>Building foundation in data cleaning, exploratory analysis, and dashboard creation</li>
-                    <li>Completing practical assignments with real-world datasets</li>
-                </ul>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- Contact -->
-    <section class="section" id="contact">
-        <div class="container">
-            <h2 class="section-title">Contact</h2>
-            <div class="contact-grid">
-                <div class="contact-item">
-                    <div class="contact-label">Email</div>
-                    <a href="mailto:mhdshabil17@gmail.com" class="contact-value">mhdshabil17@gmail.com</a>
-                </div>
-                <div class="contact-item">
-                    <div class="contact-label">LinkedIn</div>
-                    <a href="https://linkedin.com/in/mohammed-shabil" target="_blank" rel="noopener" class="contact-value">linkedin.com/in/mohammed-shabil</a>
-                </div>
-                <div class="contact-item">
-                    <div class="contact-label">Location</div>
-                    <span class="contact-value">Kochi, Kerala, India</span>
-                </div>
-                <div class="contact-item">
-                    <div class="contact-label">Resume</div>
-                    <a href="#" class="contact-value">Download PDF ↓</a>
+    <main>
+        <!-- About -->
+        <section class="section" id="about">
+            <div class="container">
+                <h2 class="section-title">About</h2>
+                <div class="about-text">
+                    <p>I am a <strong>Data Analyst</strong> with a B.Com in Finance and Taxation and hands-on project work across Excel, MySQL, and Python. I turn operational and e-commerce datasets into clean KPI reporting, pricing audits, and clear business summaries.</p>
+                    <p>Before focusing on analytics, I spent 3 months as a Cargo Operations Executive at <strong>Malabar Logistics (IATA Accredited)</strong> at Calicut Airport, reconciling 300+ monthly export consignments and Air Waybills (AWBs) in Focus ERP and Microsoft Excel.</p>
+                    <p>Open to Data Analyst, Junior Data Analyst, BI Analyst, and Reporting Analyst roles in Kochi, Bengaluru, Hyderabad, or remote.</p>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
+
+        <!-- Projects -->
+        <section class="section" id="projects">
+            <div class="container">
+                <h2 class="section-title">Featured Analytics Projects</h2>
+                <div class="projects-grid">
+
+                    <!-- Project 1: Excel Dashboard -->
+                    <article class="project-card">
+                        <div class="project-metrics" aria-label="Excel dashboard key metrics">
+                            <div class="metric-box">
+                                <span class="metric-value">199</span>
+                                <span class="metric-label">Active Employees (6 Depts)</span>
+                            </div>
+                            <div class="metric-box">
+                                <span class="metric-value">$15.04M</span>
+                                <span class="metric-label">Total Payroll Tracked</span>
+                            </div>
+                            <div class="metric-box">
+                                <span class="metric-value">13.25%</span>
+                                <span class="metric-label">Top Performer Ratio</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Enterprise Workforce &amp; Compensation Dashboard</h3>
+                            <p class="project-desc">Interactive Excel dashboard built on a Power Pivot Data Model linking 7 Pivot Tables, 3 slicers, 4 Excel Tables, and 6 charts to analyze 310 HR source rows filtered to 199 active employees. Includes a dynamic TEXTJOIN header, IFS bonus tiers, and a Department Audit Ledger tracking $15,036,764 in total payroll and $75,562 average salary.</p>
+                            <div class="project-tech">
+                                <span class="tech-pill">Microsoft Excel</span>
+                                <span class="tech-pill">Power Pivot Data Model</span>
+                                <span class="tech-pill">Pivot Tables</span>
+                                <span class="tech-pill">GETPIVOTDATA</span>
+                                <span class="tech-pill">HR Analytics</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/shabie77/enterprise-workforce-compensation-excel-dashboard" target="_blank" rel="noopener noreferrer" class="project-link">GitHub Repo</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2: MySQL Analytics -->
+                    <article class="project-card">
+                        <div class="project-metrics" aria-label="MySQL project key metrics">
+                            <div class="metric-box">
+                                <span class="metric-value">5,436</span>
+                                <span class="metric-label">Listing Records</span>
+                            </div>
+                            <div class="metric-box">
+                                <span class="metric-value">51.99%</span>
+                                <span class="metric-label">Top 2 Merchant Share</span>
+                            </div>
+                            <div class="metric-box">
+                                <span class="metric-value">12</span>
+                                <span class="metric-label">Structured MySQL Queries</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">E-Commerce Listing &amp; Pricing Analytics</h3>
+                            <p class="project-desc">Single-table MySQL analysis of 5,436 listing records ($2.68M summed listing-price value) using aggregations, CASE expressions, CTEs, and window functions (ROW_NUMBER, DENSE_RANK, cumulative SUM). Found top 2 merchants (Bestbuy.com at 31.87% and bhphotovideo.com at 20.12%) drove $1.39M, while 7 records across 3 merchants lacked availability metadata.</p>
+                            <div class="project-tech">
+                                <span class="tech-pill">MySQL</span>
+                                <span class="tech-pill">CTEs</span>
+                                <span class="tech-pill">Window Functions</span>
+                                <span class="tech-pill">Data Quality</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/shabie77/ecommerce-pricing-analytics-sql" target="_blank" rel="noopener noreferrer" class="project-link">GitHub Repo</a>
+                                <a href="https://github.com/shabie77/ecommerce-pricing-analytics-sql/blob/main/MYSQL%20Project_ecommerce_transaction.pdf" target="_blank" rel="noopener noreferrer" class="project-link">PDF Report</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3: Python EDA -->
+                    <article class="project-card">
+                        <div class="project-metrics" aria-label="Python EDA key metrics">
+                            <div class="metric-box">
+                                <span class="metric-value">50,000</span>
+                                <span class="metric-label">Orders Analyzed (62 Fields)</span>
+                            </div>
+                            <div class="metric-box">
+                                <span class="metric-value">$20.06M</span>
+                                <span class="metric-label">Gross Merchandise Value</span>
+                            </div>
+                            <div class="metric-box">
+                                <span class="metric-value">~70%</span>
+                                <span class="metric-label">Flat Discount Incidence</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">E-Commerce Sales, Margin &amp; Discount Analysis (2025)</h3>
+                            <p class="project-desc">Python exploratory data analysis examining discounts, category profit margins, delivery velocity, and loyalty tiers. Showed flat discount incidence across Regular (69.99%), Premium (69.77%), and VIP (69.95%) tiers with nearly identical median order values ($286.44 to $288.31), ~37% category margins (36.6% to 37.7%), and flat ~3.0 star ratings across 1 to 14 day deliveries (37,604 delivered orders).</p>
+                            <div class="project-tech">
+                                <span class="tech-pill">Python</span>
+                                <span class="tech-pill">Pandas</span>
+                                <span class="tech-pill">NumPy</span>
+                                <span class="tech-pill">Matplotlib</span>
+                                <span class="tech-pill">Seaborn</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/shabie77/ecommerce-sales-discount-analysis" target="_blank" rel="noopener noreferrer" class="project-link">GitHub Repo</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 4: LBS Tool -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="assets/lbs-predictor-placeholder.jpg" loading="lazy" alt="LBS Tool Kerala B.Sc. Nursing admission cutoff analytics interface preview showing PCB marks input, district selection, and college cutoff classifications">
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">LBS Tool: B.Sc. Nursing Admission Analytics Platform</h3>
+                            <p class="project-desc">Live web app built on 12,195 B.Sc. Nursing allotment records from the 2024 to 2025 Kerala admission cycles, standardized into 1,426 college-quota cutoff benchmarks across 180 colleges. Applies rule-based mark-to-cutoff logic to classify applicant choices into Safe, Possible, or Dream tiers with structured WhatsApp lead routing.</p>
+                            <div class="project-tech">
+                                <span class="tech-pill">Python</span>
+                                <span class="tech-pill">Pandas</span>
+                                <span class="tech-pill">Next.js</span>
+                                <span class="tech-pill">TypeScript</span>
+                                <span class="tech-pill">Tailwind CSS</span>
+                                <span class="tech-pill">Vercel</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://lbs-tool.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">Live App</a>
+                                <a href="https://github.com/shabie77/LBS-Tool" target="_blank" rel="noopener noreferrer" class="project-link">GitHub Repo</a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+
+                <h3 class="subsection-title">Side Build</h3>
+                <div class="projects-grid">
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="assets/crypton-intel-placeholder.jpg" loading="lazy" alt="Crypton Intel Telegram market intelligence dashboard preview showing candlestick structure, RSI levels, and scheduled digest formatting">
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Crypton Intel: Market Intelligence &amp; Telegram Bot</h3>
+                            <p class="project-desc">Asynchronous Python pipeline streaming public Binance market data to compute indicator checks (RSI, moving averages, volume spikes) and deliver scheduled 4-hour summaries and alerts through Telegram. Informational tool only, not financial advice.</p>
+                            <div class="project-tech">
+                                <span class="tech-pill">Python</span>
+                                <span class="tech-pill">asyncio</span>
+                                <span class="tech-pill">WebSockets</span>
+                                <span class="tech-pill">NumPy</span>
+                                <span class="tech-pill">Telegram API</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://t.me/Alert71_bot" target="_blank" rel="noopener noreferrer" class="project-link">Telegram Bot</a>
+                                <a href="https://github.com/shabie77/Crypton-Intel" target="_blank" rel="noopener noreferrer" class="project-link">GitHub Repo</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section class="section" id="skills">
+            <div class="container">
+                <h2 class="section-title">Technical Skills</h2>
+                <div class="skills-grid">
+
+                    <div class="skill-group">
+                        <div class="skill-group-title">SQL &amp; Databases</div>
+                        <div class="skill-tags">
+                            <span class="skill-tag">MySQL</span>
+                            <span class="skill-tag">CTEs</span>
+                            <span class="skill-tag">Window Functions</span>
+                            <span class="skill-tag">CASE Expressions</span>
+                            <span class="skill-tag">Aggregations</span>
+                            <span class="skill-tag">Data Quality Checks</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-group">
+                        <div class="skill-group-title">Excel &amp; BI Reporting</div>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Microsoft Excel</span>
+                            <span class="skill-tag">Power Pivot Data Model</span>
+                            <span class="skill-tag">Pivot Tables</span>
+                            <span class="skill-tag">Slicers</span>
+                            <span class="skill-tag">GETPIVOTDATA</span>
+                            <span class="skill-tag">SUMIFS / AVERAGEIFS / COUNTIFS</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-group">
+                        <div class="skill-group-title">Python &amp; Analytics</div>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">Pandas</span>
+                            <span class="skill-tag">NumPy</span>
+                            <span class="skill-tag">Matplotlib</span>
+                            <span class="skill-tag">Seaborn</span>
+                            <span class="skill-tag">Exploratory Data Analysis (EDA)</span>
+                            <span class="skill-tag">Descriptive Statistics</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-group">
+                        <div class="skill-group-title">Tools &amp; Structured Training</div>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Git</span>
+                            <span class="skill-tag">GitHub</span>
+                            <span class="skill-tag">Google Colab</span>
+                            <span class="skill-tag">Jupyter Notebook</span>
+                            <span class="skill-tag">Vercel</span>
+                            <span class="skill-tag">Power BI (Training)</span>
+                            <span class="skill-tag">DAX (Training)</span>
+                            <span class="skill-tag">Tableau (Training)</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience -->
+        <section class="section" id="experience">
+            <div class="container">
+                <h2 class="section-title">Experience</h2>
+
+                <div class="exp-item">
+                    <div class="exp-header">
+                        <span class="exp-title">Data Analytics Intern</span>
+                        <span class="exp-date">May 2026 to Nov 2026</span>
+                    </div>
+                    <div class="exp-company">SMEC Technologies (SMEClabs), Kochi, Kerala</div>
+                    <ul class="exp-bullets">
+                        <li>Completed hands-on data cleaning, SQL querying, and KPI dashboarding across operational and e-commerce datasets.</li>
+                        <li>Built and verified portfolio projects in MySQL, Excel Power Pivot Data Model, and Python covering pricing analysis, data quality checks, and reporting.</li>
+                        <li>Completed structured training across SQL, Microsoft Excel reporting, Python exploratory data analysis, Power BI, DAX, and Tableau.</li>
+                    </ul>
+                </div>
+
+                <div class="exp-item">
+                    <div class="exp-header">
+                        <span class="exp-title">Cargo Operations Executive</span>
+                        <span class="exp-date">Dec 2025 to Feb 2026</span>
+                    </div>
+                    <div class="exp-company">Malabar Logistics (IATA Accredited), Calicut Airport, Kerala</div>
+                    <ul class="exp-bullets">
+                        <li>Reconciled 300+ monthly international export consignments and Air Waybills (AWBs) per IATA procedures, checking cargo manifest consistency.</li>
+                        <li>Managed HSN code classification and commodity taxonomy in Focus ERP across ICEGATE, eSanchit, and Plant Quarantine workflows.</li>
+                        <li>Maintained daily shipment tracking records and operational spreadsheets in Microsoft Excel.</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="section" id="contact">
+            <div class="container">
+                <h2 class="section-title">Contact</h2>
+                <div class="contact-grid">
+                    <div class="contact-item">
+                        <div class="contact-label">Email</div>
+                        <a href="mailto:mohdshabil.e@gmail.com" class="contact-value">mohdshabil.e@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-label">LinkedIn</div>
+                        <a href="https://www.linkedin.com/in/mohammed-shabil" target="_blank" rel="noopener noreferrer" class="contact-value">linkedin.com/in/mohammed-shabil</a>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-label">GitHub</div>
+                        <a href="https://github.com/shabie77" target="_blank" rel="noopener noreferrer" class="contact-value">github.com/shabie77</a>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-label">Resume</div>
+                        <a href="mailto:mohdshabil.e@gmail.com?subject=Resume%20Request" class="contact-value">Request PDF via Email</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
 
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <p class="footer-text">Open to remote roles — reach out via email or LinkedIn.</p>
-            <p class="footer-cta">© 2026 Mohammed Shabil E</p>
+            <p class="footer-text">Kochi, Kerala, India. Open to Data Analyst, Junior Data Analyst, BI Analyst, and Reporting Analyst roles.</p>
+            <p class="footer-cta">&copy; 2026 Mohammed Shabil E</p>
         </div>
     </footer>
 
-    <!-- FORCE SAME-PAGE NAVIGATION -->
     <script>
-    (function() {
-        // Override ALL clicks on hash links to prevent new tabs
-        document.addEventListener('click', function(e) {
-            var link = e.target.closest('a');
-            if (!link) return;
+    function toggleNav(btn) {
+        var nav = document.getElementById('nav-links');
+        var isOpen = nav.classList.toggle('active');
+        btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    }
 
-            var href = link.getAttribute('href');
-            if (!href) return;
-
-            // If it's a hash link (starts with #), force same-page behavior
-            if (href.indexOf('#') === 0 && href.length > 1) {
-                e.preventDefault();
-                e.stopPropagation();
-
-                var target = document.querySelector(href);
-                if (target) {
-                    target.scrollIntoView({ behavior: 'smooth' });
-                }
-
-                // Update URL without page reload
-                history.pushState(null, null, href);
-                return false;
+    document.querySelectorAll('#nav-links a').forEach(function(link) {
+        link.addEventListener('click', function() {
+            var nav = document.getElementById('nav-links');
+            var btn = document.querySelector('.nav-toggle');
+            if (nav.classList.contains('active')) {
+                nav.classList.remove('active');
+                if (btn) btn.setAttribute('aria-expanded', 'false');
             }
-        }, true);
-
-        // Also strip any sneaky target="_blank" from nav anchors on load
-        document.querySelectorAll('a[href^="#"]').forEach(function(link) {
-            link.removeAttribute('target');
         });
-    })();
+    });
     </script>
 
 </body>
